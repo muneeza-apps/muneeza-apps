@@ -1,4 +1,4 @@
-![LinkedIn banner](linkedin-banner-qr.png)
+![GitHub banner](github-banner-centered.png)
 
 <div align="center">
 
