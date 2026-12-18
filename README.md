@@ -80,6 +80,30 @@ My reach goes beyond the classroom. I compete in **international hackathons, cod
 | **AI Hand Tracking Web App** | Real time computer vision hand tracking with MediaPipe | Flutter, MediaPipe |
 | **Business Task Manager** | Student enrollments, courses, and monthly progress with priority tasks and statistics | Flutter, Dart |
 
+
+## Trophy Case
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=muneeza-apps&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies">
+
+</div>
+
+## Project Cards
+
+<div align="center">
+
+<a href="https://github.com/muneeza-apps/hackerrank-orchestrate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=muneeza-apps&repo=hackerrank-orchestrate&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" alt="HackerRank Orchestrate card"></a>
+<a href="https://github.com/muneeza-apps/Air-Writing"><img src="https://github-readme-stats.vercel.app/api/pin/?username=muneeza-apps&repo=Air-Writing&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" alt="Air Writing card"></a>
+
+<a href="https://github.com/muneeza-apps/agri-assist"><img src="https://github-readme-stats.vercel.app/api/pin/?username=muneeza-apps&repo=agri-assist&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" alt="Agri Assist card"></a>
+<a href="https://github.com/muneeza-apps/my-trading-agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=muneeza-apps&repo=my-trading-agent&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" alt="Trading agent card"></a>
+
+<a href="https://github.com/muneeza-apps/Handsconnect-webapp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=muneeza-apps&repo=Handsconnect-webapp&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" alt="Handsconnect card"></a>
+<a href="https://github.com/muneeza-apps/business_task_management_app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=muneeza-apps&repo=business_task_management_app&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" alt="Business task manager card"></a>
+
+</div>
+
 ## GitHub Stats
 
 <div align="center">
@@ -94,6 +118,26 @@ My reach goes beyond the classroom. I compete in **international hackathons, cod
 <br>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=muneeza-apps&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=a371f7&point=ffffff" width="100%" alt="Contribution activity graph">
+
+</div>
+
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer quote">
+
+</div>
+
+
+## Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muneeza-apps/muneeza-apps/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muneeza-apps/muneeza-apps/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/muneeza-apps/muneeza-apps/output/github-contribution-grid-snake.svg">
+</picture>
 
 </div>
 
