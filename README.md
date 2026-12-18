@@ -85,7 +85,7 @@ My reach goes beyond the classroom. I compete in **international hackathons, cod
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=muneeza-apps&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies">
+<img src="images/trophy-case.png" width="100%" alt="Trophy case: HackerRank, Dark Factory, NovaAI, AI Agents, Node.js and Flutter">
 
 </div>
 
