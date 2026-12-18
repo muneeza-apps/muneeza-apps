@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:a371f7&height=230&section=header&text=Muneeza&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20AI%20Agent%20Builder%20%7C%20International%20Hackathon%20Competitor&descAlignY=58&descSize=20" width="100%" alt="Muneeza banner">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:8957e5,100:db61a2&height=230&section=header&text=Muneeza&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20AI%20Agent%20Builder%20%7C%20International%20Hackathon%20Competitor&descAlignY=58&descSize=20" width="100%" alt="Muneeza banner">
 
 <a href="https://github.com/muneeza-apps">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&lines=I+build+apps%2C+backends+and+AI+agents;Flutter.+Node.js.+Python.+TypeScript.;International+hackathons+and+coding+contests;From+Pakistan+to+the+world." alt="Typing introduction">
@@ -157,6 +157,6 @@ My reach goes beyond the classroom. I compete in **international hackathons, cod
   <img src="https://img.shields.io/badge/See%20my%20latest%20project-HackerRank%20Orchestrate-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Latest project">
 </a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a371f7,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" alt="Footer wave">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:db61a2,50:8957e5,100:1f6feb&height=120&section=footer" width="100%" alt="Footer wave">
 
 </div>
