@@ -1,3 +1,5 @@
+![LinkedIn banner](linkedin-banner-qr.png)
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:a371f7&height=230&section=header&text=Muneeza&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20AI%20Agent%20Builder%20%7C%20International%20Hackathon%20Competitor&descAlignY=58&descSize=20" width="100%" alt="Muneeza banner">
