@@ -74,6 +74,7 @@ My reach goes beyond the classroom. I compete in **international hackathons, cod
 | Project | What it is | Stack |
 |---|---|---|
 | **[HackerRank Orchestrate](https://github.com/muneeza-apps/hackerrank-orchestrate)** | Marketing budget allocation across 500 requests and 30 campaigns, output accuracy 24.6/30 in official evaluation | Python, SQLite |
+| **MediScan AI (Final Year Project)** | Edge AI dermatological triage and biosensor telemetry for offline healthcare in low resource environments, with a web admin portal for clinical encounters and reports | Flutter, Firebase, Edge AI |
 | **NovaAI Trading Agent** | Intelligent trading agent built with an international team at a global AI hackathon | TypeScript, AI Agents |
 | **AI for Farmers in Punjab** | Multimodal AI assistant designed for farmers in Punjab, Pakistan | TypeScript, AI |
 | **Anti Gravity Handwriting App** | Futuristic handwriting to text app with zero gravity UI, glassmorphic design, and spatial hand tracking | Flutter, ML Kit |
@@ -85,7 +86,7 @@ My reach goes beyond the classroom. I compete in **international hackathons, cod
 
 <div align="center">
 
-<img src="images/trophy-case.png" width="100%" alt="Trophy case: HackerRank, NovaAI, AI Agents, Coding Contests, Node.js and Flutter">
+<img src="images/trophy-case.png" width="100%" alt="Trophy case: HackerRank, MediScan AI final year project, NovaAI, AI Agents, Coding Contests and Node.js">
 
 </div>
 
@@ -100,7 +101,7 @@ My reach goes beyond the classroom. I compete in **international hackathons, cod
 <a href="https://github.com/muneeza-apps/my-trading-agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=muneeza-apps&repo=my-trading-agent&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" alt="Trading agent card"></a>
 
 <a href="https://github.com/muneeza-apps/Handsconnect-webapp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=muneeza-apps&repo=Handsconnect-webapp&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" alt="Handsconnect card"></a>
-<a href="https://github.com/muneeza-apps/business_task_management_app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=muneeza-apps&repo=business_task_management_app&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" alt="Business task manager card"></a>
+<a href="https://github.com/muneeza-apps/Medi_Scan_AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=muneeza-apps&repo=Medi_Scan_AI&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" alt="MediScan AI card"></a>
 
 </div>
 
