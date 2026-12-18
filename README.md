@@ -85,7 +85,7 @@ My reach goes beyond the classroom. I compete in **international hackathons, cod
 
 <div align="center">
 
-<img src="images/trophy-case.png" width="100%" alt="Trophy case: HackerRank, Dark Factory, NovaAI, AI Agents, Node.js and Flutter">
+<img src="images/trophy-case.png" width="100%" alt="Trophy case: HackerRank, NovaAI, AI Agents, Coding Contests, Node.js and Flutter">
 
 </div>
 
